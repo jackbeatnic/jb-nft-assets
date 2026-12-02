@@ -1,0 +1,46 @@
+{
+ "name": "FS #7450 B SOL",
+ "symbol": "JBG",
+ "description": "FS #7450 B by Jack Beatnic. Flower Stories series; original in Flower Stories vol. 3 on Base. Solana edition of the original work, minted on demand from JB Gallery. Up to 10000 Solana editions.",
+ "image": "https://jackbeatnic.github.io/jb-nft-assets/media/flower_stories/7450.jpg",
+ "external_url": "https://jackbeatnic.art/",
+ "attributes": [
+  {
+   "trait_type": "Series",
+   "value": "Flower Stories"
+  },
+  {
+   "trait_type": "Origin chain",
+   "value": "Base"
+  },
+  {
+   "trait_type": "Origin collection",
+   "value": "Flower Stories vol. 3"
+  },
+  {
+   "trait_type": "Origin collection ID",
+   "value": "base_flower_stories_vol3"
+  },
+  {
+   "trait_type": "Origin contract",
+   "value": "0xca201a1654acd30580c0fbab4cac88bf0df65e7d"
+  },
+  {
+   "trait_type": "Origin token ID",
+   "value": "2241"
+  },
+  {
+   "trait_type": "Editions",
+   "value": 10000
+  }
+ ],
+ "properties": {
+  "category": "image",
+  "files": [
+   {
+    "uri": "https://jackbeatnic.github.io/jb-nft-assets/media/flower_stories/7450.jpg",
+    "type": "image/png"
+   }
+  ]
+ }
+}
