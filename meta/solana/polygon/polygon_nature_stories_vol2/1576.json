@@ -1,8 +1,8 @@
 {
- "name": "Flower stories #1429 SOL",
+ "name": "NS #5197 SOL",
  "symbol": "JBG",
- "description": "Flower stories #1429 by Jack Beatnic. Nature Stories series; original in Nature Stories vol. 2 on Polygon. Solana edition of the original work, minted on demand from JB Gallery. Up to 10000 Solana editions.",
- "image": "https://ipfs.io/ipfs/bafybeib6j66bkd5qy2qozq7vw23jkayx3bpz3yk4pecc47ymo6lipel5fq",
+ "description": "NS #5197 by Jack Beatnic. Nature Stories series; original in Nature Stories vol. 2 on Polygon. Solana edition of the original work, minted on demand from JB Gallery. Up to 10000 Solana editions.",
+ "image": "https://jackbeatnic.github.io/jb-nft-assets/media/nature_stories/5197.jpg",
  "external_url": "https://jackbeatnic.art/",
  "attributes": [
   {
@@ -38,7 +38,7 @@
   "category": "image",
   "files": [
    {
-    "uri": "https://ipfs.io/ipfs/bafybeib6j66bkd5qy2qozq7vw23jkayx3bpz3yk4pecc47ymo6lipel5fq",
+    "uri": "https://jackbeatnic.github.io/jb-nft-assets/media/nature_stories/5197.jpg",
     "type": "image/jpeg"
    }
   ],

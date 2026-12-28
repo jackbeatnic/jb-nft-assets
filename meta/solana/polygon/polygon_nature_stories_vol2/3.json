@@ -1,8 +1,8 @@
 {
- "name": "NS #56 SOL",
+ "name": "NS #5203 SOL",
  "symbol": "JBG",
- "description": "NS #56 by Jack Beatnic. Nature Stories series; original in Nature Stories vol. 2 on Polygon. Solana edition of the original work, minted on demand from JB Gallery. Up to 10000 Solana editions.",
- "image": "https://ipfs.io/ipfs/bafybeibiashohhb7v5j6zq5kggxwzkp5islklfxwiil2r33diqi6gtjmfm",
+ "description": "NS #5203 by Jack Beatnic. Nature Stories series; original in Nature Stories vol. 2 on Polygon. Solana edition of the original work, minted on demand from JB Gallery. Up to 10000 Solana editions.",
+ "image": "https://jackbeatnic.github.io/jb-nft-assets/media/nature_stories/5203.jpg",
  "external_url": "https://jackbeatnic.art/",
  "attributes": [
   {
@@ -38,7 +38,7 @@
   "category": "image",
   "files": [
    {
-    "uri": "https://ipfs.io/ipfs/bafybeibiashohhb7v5j6zq5kggxwzkp5islklfxwiil2r33diqi6gtjmfm",
+    "uri": "https://jackbeatnic.github.io/jb-nft-assets/media/nature_stories/5203.jpg",
     "type": "image/jpeg"
    }
   ],
